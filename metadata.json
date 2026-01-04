@@ -1,0 +1,5 @@
+{
+  "name": "MTVAi",
+  "description": "An advanced multimodal AI agent capable of intelligent conversation and real-time image analysis using Gemini 3 Flash.",
+  "requestFramePermissions": []
+}
